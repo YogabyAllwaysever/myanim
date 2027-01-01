@@ -1,0 +1,27 @@
+{
+  "name": "myanim",
+  "version": "0.1.0",
+  "description": "Bikin animasi slow-mo dari urutan gambar di ZIP. Streaming, custom FPS, export MP4 1080p.",
+  "type": "module",
+  "bin": {
+    "myanim": "bin/myanim.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./bin/myanim.js"
+  },
+  "dependencies": {
+    "prompts": "^2.4.2",
+    "yauzl": "^3.4.0"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "keywords": [],
+  "author": ""
+}
